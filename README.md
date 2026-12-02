@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Product Management System
 
 REST API + dashboard built with **Java 17, Spring Boot 3, Spring Data JPA, MySQL, HTML5, Bootstrap 5 and Vanilla JavaScript (Fetch API)**.
@@ -190,3 +191,6 @@ Run in Eclipse: right-click the project -> **Run As -> JUnit Test** (or **Run As
 - [ ] Low-stock (quantity < 5) rows show the red badge
 - [ ] Data is still there after restarting the application (persisted in MySQL)
 - [ ] You can explain the 3 layers: Controller -> Service -> Repository -> MySQL, plus DTO and exception handler
+=======
+# Product-management-Mini-Project-
+>>>>>>> fe97254b6bd92af1b3ea566d22053dc2938b98e5
