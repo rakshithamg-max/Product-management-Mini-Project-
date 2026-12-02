@@ -1,0 +1,10 @@
+target/
+.git/
+.gitignore
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+README.md
+DEPLOY_ON_RENDER.md
